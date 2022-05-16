@@ -1,0 +1,7 @@
+
+|SI.NO|NAMES|ADDRESS|HOBBIES|BRANCH|PHOTOS|
+|-----|-----|-------|-------|---------|------|
+|1.|SHUBHAM|Devikhindi|TRAVELING,MUSIC,READING, SWIMMING|ELECTRONICS AND COMMUNICATION|![](https://github.com/GROUP-01/acitivty-1/blob/main/4.jpeg)|
+|2.|RECHAL|BELGUM|BIKE RIDE,TRACKING,MUSIC|ELECTRONIC AND COMMUNICATION|![](https://github.com/GROUP-01/no-use/blob/main/5.jpeg)|
+|3.|SHRADDHA|BELGUM|LISTING SONGS,DANCING,FOOTBOLL,BODYBUILDING,FITNESS|COMPUTER SCIENCE|![](https://github.com/GROUP-01/no-use/blob/main/6.jpeg)|
+|4.|GULSHANKUMAR|Uttarakhand|MOVIES,READING,PLAYING TRACKING|COMPUTER SCIENCE|![](https://github.com/GROUP-01/no-use/blob/main/APPPANNA%20BHAI.jpeg)|
